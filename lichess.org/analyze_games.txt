@@ -1,19 +1,23 @@
 Opponent             Type               W    L    D   Score%  Live
 ------------------------------------------------------------------
-DanTup               antichess         24   21    3     53.1     1
-DanTup               atomic             3    6    0     33.3     1
-DanTup               chess960           1    0    0    100.0      
-DanTup               correspondence   113    9    2     91.9     3
-DanTup               crazyhouse        38    7    0     84.4     1
-DanTup               horde              6    0    0    100.0     1
-DanTup               kingOfTheHill      8    4    0     66.7      
-DanTup               racingKings       18   11    5     60.3     1
-DanTup               threeCheck        15    5    0     75.0      
+DanTup               antichess         24   24    3     50.0      
+DanTup               atomic             4    8    0     33.3      
+DanTup               chess960           2    0    0    100.0      
+DanTup               correspondence   121   13    2     89.7      
+DanTup               crazyhouse        40    7    0     85.1      
+DanTup               horde              8    0    0    100.0     1
+DanTup               kingOfTheHill     11    4    0     73.3      
+DanTup               racingKings       20   11    6     62.2      
+DanTup               threeCheck        16    5    0     76.2      
 Bearded_Bard         antichess          3    0    0    100.0      
 Bearded_Bard         atomic             1    2    0     33.3      
-Bearded_Bard         correspondence     4   10    0     28.6     2
-Bearded_Bard         horde              0    0    0        -     2
+Bearded_Bard         chess960           0    2    0      0.0      
+Bearded_Bard         correspondence     5   13    0     27.8      
+Bearded_Bard         crazyhouse         0    2    0      0.0      
+Bearded_Bard         horde              0    2    0      0.0      
+Bearded_Bard         kingOfTheHill      1    1    0     50.0      
 Bearded_Bard         racingKings        2    0    0    100.0      
+Jwall4               correspondence     0    2    0      0.0     2
 Armin700             correspondence     1    0    0    100.0      
 ErzhanBanana         blitz              0    1    0      0.0      
 maudegone            correspondence     1    0    0    100.0      
@@ -22,14 +26,14 @@ ShadowEngine         blitz              0    0    1     50.0
 
 TOTAL by type                           W    L    D   Score%  Live
 ------------------------------------------------------------------
-                     antichess         27   21    3     55.9     1
-                     atomic             4    8    0     33.3     1
+                     antichess         27   24    3     52.8      
+                     atomic             5   10    0     33.3      
                      blitz              1    1    1     50.0      
-                     chess960           1    0    0    100.0      
-                     correspondence   119   19    2     85.7     5
-                     crazyhouse        38    7    0     84.4     1
-                     horde              6    0    0    100.0     3
-                     kingOfTheHill      8    4    0     66.7      
-                     racingKings       20   11    5     62.5     1
-                     threeCheck        15    5    0     75.0      
-                     ALL              239   76   11     75.0    12
+                     chess960           2    2    0     50.0      
+                     correspondence   128   28    2     81.6     2
+                     crazyhouse        40    9    0     81.6      
+                     horde              8    2    0     80.0     1
+                     kingOfTheHill     12    5    0     70.6      
+                     racingKings       22   11    6     64.1      
+                     threeCheck        16    5    0     76.2      
+                     ALL              261   97   12     72.2     3

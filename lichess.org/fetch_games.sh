@@ -17,6 +17,8 @@
 
 set -euo pipefail
 
+command -v jq >/dev/null || { echo "jq is required" >&2; exit 1; }
+
 USER_NAME="${1:-dferret}"
 OUT="${2:-games.ndjson}"
 # `ongoing=true` is needed or in-progress games are silently omitted.
@@ -44,7 +46,17 @@ for attempt in 1 2 3 4 5 6 7 8; do
     "$URL")
 
   if [[ "$code" == "200" ]]; then
-    mv "${OUT}.tmp" "$OUT"
+    # Make the file diff-friendly across re-runs:
+    #  - Drop per-user profile fields (flair, patron status/color). Lichess
+    #    embeds each player's *current* profile in every game, so changing
+    #    them rewrites every historical line.
+    #  - Sort oldest-first so new games append at the end of the file.
+    jq -c '.players |= map_values(
+             if has("user") then .user |= del(.flair, .patron, .patronColor) else . end
+           )' "${OUT}.tmp" \
+      | jq -s -c 'sort_by(.createdAt, .id)[]' > "${OUT}.tmp2"
+    rm -f "${OUT}.tmp"
+    mv "${OUT}.tmp2" "$OUT"
     echo "OK: $(wc -l < "$OUT") games written to $OUT"
     exit 0
   fi
