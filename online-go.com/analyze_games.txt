@@ -1,0 +1,417 @@
+Opponent               Type                    W    L    D   Score% Annul  Live
+-------------------------------------------------------------------------------
+DanTup                 9x9 correspondence      2    1    0     66.7
+DanTup                 9x9 live                3    3    0     50.0
+DanTup                 13x13 correspondence    3    0    0    100.0
+DanTup                 13x13 live              1    0    0    100.0
+DanTup                 19x19 correspondence  102   51    0     66.7     3     1
+DanTup                 25x25 correspondence    3    0    0    100.0
+James Story            9x9 correspondence      0    1    0      0.0     1
+James Story            13x13 correspondence    1    2    0     33.3
+James Story            13x13 live              1    1    0     50.0
+James Story            19x19 correspondence    0    3    0      0.0     1
+James Story            19x19 live              7   22    0     24.1     3
+stan.s                 9x9 live                0    1    0      0.0
+stan.s                 13x13 correspondence    0    1    0      0.0
+stan.s                 13x13 live              0    3    0      0.0     1
+stan.s                 19x19 correspondence    1    1    0     50.0
+stan.s                 19x19 live             11   16    0     40.7     1
+Master Mantis          9x9 live               11    8    0     57.9
+jneumann               9x9 live                8    3    0     72.7
+MarDonX9               9x9 live                4    0    0    100.0
+MarDonX9               19x19 correspondence    2    0    0    100.0
+MarDonX9               19x19 live              1    0    0    100.0     3
+alephander             9x9 correspondence      1    0    0    100.0
+alephander             13x13 correspondence    3    4    0     42.9
+nofacade               9x9 correspondence      1    0    0    100.0
+nofacade               13x13 correspondence    1    0    0    100.0
+nofacade               19x19 correspondence    1    1    0     50.0     1
+nofacade               19x19 live              0    1    0      0.0
+cdingo                 13x13 correspondence    1    1    0     50.0
+cdingo                 13x13 live              0    1    0      0.0
+cdingo                 19x19 correspondence    0    2    0      0.0
+KasiaWPikutkowie       9x9 live                3    1    0     75.0
+KasiaWPikutkowie       13x13 live              0    1    0      0.0
+LorenOfOmaha           9x9 correspondence      1    1    0     50.0
+LorenOfOmaha           13x13 correspondence    1    0    0    100.0
+LorenOfOmaha           19x19 correspondence    2    0    0    100.0
+sartak                 9x9 live                1    0    0    100.0
+sartak                 13x13 correspondence    0    2    0      0.0
+sartak                 19x19 correspondence    0    2    0      0.0
+yanick                 13x13 correspondence    3    1    0     75.0
+yanick                 19x19 correspondence    1    0    0    100.0
+davidrobs              9x9 live                1    3    0     25.0
+houseabsolute          13x13 correspondence    0    3    0      0.0
+houseabsolute          19x19 correspondence    0    1    0      0.0
+AgentShabu             9x9 live                2    1    0     66.7
+apiarian               13x13 correspondence    0    2    0      0.0
+apiarian               19x19 correspondence    0    1    0      0.0
+babyangel              9x9 live                1    2    0     33.3
+carami                 13x13 correspondence    2    1    0     66.7
+CeoTempest             9x9 blitz               0    1    0      0.0     2
+harry61034bdc720b79cf14404 9x9 live                3    0    0    100.0
+innerversitysound      9x9 live                1    2    0     33.3
+joegoe                 9x9 live                1    2    0     33.3
+Momonosuke             9x9 live                2    1    0     66.7
+nicknisi               9x9 correspondence      0    0    0        -     2
+nicknisi               9x9 live                1    0    0    100.0
+trohde                 19x19 correspondence    1    2    0     33.3
+a-e-i                  9x9 live                0    2    0      0.0
+AERoss                 9x9 live                0    2    0      0.0
+agnarholst             9x9 live                2    0    0    100.0
+averagejoe0108         13x13 correspondence    1    0    0    100.0     1
+BlueRanga              9x9 live                2    0    0    100.0
+BrendanBeaton          9x9 live                1    1    0     50.0
+brentjoseph            9x9 live                1    0    0    100.0
+brentjoseph            13x13 live              0    0    0        -     1
+cellar-door            9x9 live                0    2    0      0.0
+DoopyDoo               9x9 live                1    1    0     50.0
+fffggghhh              9x9 live                0    2    0      0.0
+gegeev                 13x13 live              1    0    0    100.0     1
+gogogoCuR              9x9 live                0    2    0      0.0
+Gomelo                 9x9 live                1    0    0    100.0
+Gomelo                 13x13 live              1    0    0    100.0
+Guitar Joe             9x9 live                0    0    0        -     1
+Guitar Joe             13x13 live              1    0    0    100.0
+guymat                 9x9 live                0    2    0      0.0
+hopkinsboys            9x9 live                0    1    0      0.0
+hopkinsboys            13x13 correspondence    0    1    0      0.0
+internaut42            13x13 correspondence    2    0    0    100.0
+jorgeasilva01234       9x9 blitz               2    0    0    100.0
+Juha                   9x9 live                1    1    0     50.0
+KHAE                   9x9 live                0    2    0      0.0
+lazcat                 9x9 live                1    1    0     50.0
+lazzyko                9x9 live                0    2    0      0.0
+Marfilblanco           9x9 live                0    1    0      0.0     1
+Markymark001           9x9 live                2    0    0    100.0
+mattias987             9x9 live                0    1    0      0.0
+mattias987             13x13 live              0    1    0      0.0
+optzl24                19x19 live              1    0    0    100.0     1
+Otomatone              13x13 live              0    2    0      0.0
+OwnerOfJaysSweetHams   13x13 live              0    1    0      0.0
+OwnerOfJaysSweetHams   19x19 correspondence    0    1    0      0.0
+quietly                9x9 live                1    1    0     50.0
+rdiet                  9x9 live                0    2    0      0.0
+sai.ogackt             9x9 live                1    1    0     50.0
+saltkettle             9x9 live                1    1    0     50.0
+StardustLights         9x9 live                1    1    0     50.0
+tadpoleloop            9x9 live                0    1    0      0.0     1
+TheCynicalGuy          19x19 correspondence    0    1    0      0.0
+TheCynicalGuy          19x19 live              1    0    0    100.0
+Ugo71                  13x13 live              2    0    0    100.0
+Undertaker02           13x13 live              1    1    0     50.0
+Wiccan_Wolf            13x13 live              1    1    0     50.0
+will1951               13x13 live              0    1    0      0.0
+will1951               19x19 live              1    0    0    100.0
+xdebugger              9x9 live                0    2    0      0.0
+xsingy going down      9x9 blitz               0    2    0      0.0
+YVA                    13x13 live              1    1    0     50.0
+038880                 19x19 live              0    1    0      0.0
+69696969               13x13 live              0    1    0      0.0
+8y78t67tgy67t67ytg     9x9 live                1    0    0    100.0
+_seraph_               9x9 live                1    0    0    100.0
+AbrahamvanVliet        13x13 live              1    0    0    100.0
+adhesive               9x9 live                0    1    0      0.0
+Akira3                 13x13 correspondence    0    1    0      0.0
+Akkinn                 9x9 live                1    0    0    100.0
+alexmennen             9x9 live                1    0    0    100.0
+AlexSealy              9x9 live                1    0    0    100.0
+amitayben              13x13 live              1    0    0    100.0
+amybot-beginner        9x9 rapid               1    0    0    100.0
+anchaodaobat           9x9 live                1    0    0    100.0
+anchikovani            13x13 live              1    0    0    100.0
+andrewm1177            13x13 correspondence    0    0    0        -     1
+Andrey Horsev          13x13 live              0    1    0      0.0
+Angelo56               9x9 live                1    0    0    100.0
+Arcturian              19x19 live              0    1    0      0.0
+are_cz@hotmail.com     9x9 live                1    0    0    100.0
+AreKayEss              9x9 live                0    1    0      0.0
+artem00911             9x9 live                1    0    0    100.0
+Arya97                 13x13 live              0    1    0      0.0
+asanchez               9x9 live                1    0    0    100.0
+asAStone               19x19 live              0    1    0      0.0
+AsiaFromAfrica         13x13 live              1    0    0    100.0
+audett                 19x19 live              1    0    0    100.0
+august.thitaporn       13x13 live              1    0    0    100.0
+aulavik                9x9 live                0    1    0      0.0
+Ax3-a-question         9x9 live                1    0    0    100.0
+azwarfatih             9x9 live                0    1    0      0.0
+babyc                  9x9 live                0    1    0      0.0
+bear_plays_go          9x9 live                1    0    0    100.0
+Benwa                  13x13 live              0    1    0      0.0
+Bigkaktus              9x9 live                1    0    0    100.0
+Birdlives              9x9 live                0    1    0      0.0
+BlackMagicRites        9x9 live                0    1    0      0.0
+bledar                 9x9 live                0    0    0        -     1
+Bowbow                 9x9 live                1    0    0    100.0
+BrianBroderick         9x9 live                0    1    0      0.0
+brolga                 9x9 live                0    1    0      0.0
+Burgler                9x9 live                1    0    0    100.0
+carnepan               13x13 live              1    0    0    100.0
+CatineanFlorin         9x9 live                1    0    0    100.0
+CavePrime              9x9 live                0    1    0      0.0
+cfamousstarmouse       9x9 live                1    0    0    100.0
+chaddeshon             9x9 live                0    1    0      0.0
+chan19960830           13x13 live              0    1    0      0.0
+chattateo              9x9 live                0    1    0      0.0
+chbaker0               9x9 live                0    1    0      0.0
+Chibisuketiger         9x9 live                1    0    0    100.0
+Chronlocke             19x19 correspondence    1    0    0    100.0
+CineDeCulto            9x9 live                1    0    0    100.0
+cirpis                 9x9 live                1    0    0    100.0
+Clemzo Keita           19x19 live              1    0    0    100.0
+Cloudatlas             19x19 live              0    1    0      0.0
+Clousseau              13x13 live              1    0    0    100.0
+Coarse Himalayan       13x13 live              0    1    0      0.0
+coderino               9x9 live                1    0    0    100.0
+coelidonum             9x9 live                1    0    0    100.0
+compbiobryan           9x9 live                1    0    0    100.0
+covi                   9x9 live                1    0    0    100.0
+cxfy                   9x9 live                0    1    0      0.0
+Cyngus                 9x9 live                0    1    0      0.0
+danielml01             19x19 live              0    1    0      0.0
+Darioms                13x13 live              0    1    0      0.0
+DarthGoofy             9x9 live                1    0    0    100.0
+dAsper                 9x9 live                0    1    0      0.0
+David_Vs_Covid         9x9 live                1    0    0    100.0
+dbernal                9x9 live                1    0    0    100.0
+ddteeter               9x9 correspondence      0    0    0        -     1
+deleted-7bf22394-2c80-4bc8-abf3-0f8ae76afaa2 9x9 live                1    0    0    100.0
+deleted-7e72a144-6f01-412b-ab9c-71bdb508466e 13x13 live              0    1    0      0.0
+deleted-ef70f693-9df0-43d0-9a36-0d387383bf6a 19x19 live              0    1    0      0.0
+delticwind             9x9 live                1    0    0    100.0
+dentrodomeio           9x9 live                1    0    0    100.0
+departed 2019-05-27    9x9 live                0    1    0      0.0
+diegolic               9x9 live                1    0    0    100.0
+djthedj                13x13 live              0    1    0      0.0
+dllgo                  13x13 live              1    0    0    100.0
+dnsverzijl             9x9 live                0    1    0      0.0
+Doflamengo             9x9 live                0    1    0      0.0
+Dorkidor               9x9 live                1    0    0    100.0
+dr_con                 13x13 live              1    0    0    100.0
+dz4485                 13x13 live              1    0    0    100.0
+Eggbert                9x9 live                0    1    0      0.0
+EmerGo                 19x19 live              0    1    0      0.0
+enajx                  13x13 live              1    0    0    100.0
+eren.ergur             13x13 live              1    0    0    100.0
+Eternauta              9x9 live                1    0    0    100.0
+Euphoric               9x9 live                0    1    0      0.0
+Ev Q                   13x13 live              1    0    0    100.0
+f711                   13x13 live              0    1    0      0.0
+FabiKobe               9x9 live                0    1    0      0.0
+falschbier             19x19 live              0    1    0      0.0
+Feijoa                 9x9 live                1    0    0    100.0
+felix barroche         9x9 live                1    0    0    100.0
+fire donut             9x9 live                1    0    0    100.0
+FishWizard             13x13 correspondence    0    0    0        -     1
+Fistandantilus 25k     9x9 live                1    0    0    100.0
+fran_caba              9x9 live                1    0    0    100.0
+fu.ritchie             9x9 live                1    0    0    100.0
+g-g-g-g-g-g-GOᆝ        9x9 live                1    0    0    100.0
+gaffney.tj             9x9 live                1    0    0    100.0
+Gamaldriin             9x9 live                0    1    0      0.0
+GeometricRay           9x9 live                0    1    0      0.0
+gjorgg                 9x9 live                0    1    0      0.0
+Go dancer              9x9 live                1    0    0    100.0
+godlydevil8            13x13 live              1    0    0    100.0
+goforsbai              9x9 live                1    0    0    100.0
+GoGo_Gadget            9x9 live                1    0    0    100.0
+gokul2411s             13x13 live              0    1    0      0.0
+gomen07                13x13 live              0    1    0      0.0
+Grinia26               9x9 live                0    1    0      0.0
+Hadd                   9x9 live                0    1    0      0.0
+hanquo                 9x9 live                1    0    0    100.0
+harrisan               9x9 live                1    0    0    100.0
+HaşimAygün             9x9 live                0    1    0      0.0
+HideRealName           9x9 live                0    1    0      0.0
+Hikaru 75              9x9 live                1    0    0    100.0
+hilger                 13x13 live              0    1    0      0.0
+HK Sean                9x9 live                0    1    0      0.0
+Houjicha               13x13 live              1    0    0    100.0
+Hạt đậu xanh           13x13 live              1    0    0    100.0
+il_falso               13x13 live              1    0    0    100.0
+istvanpuscas           13x13 live              0    1    0      0.0
+izok47                 9x9 live                1    0    0    100.0
+Iñaki                  13x13 correspondence    0    1    0      0.0
+JackStickley           9x9 correspondence      0    1    0      0.0
+JacobGo's              9x9 live                0    1    0      0.0
+jamisons9888           9x9 live                1    0    0    100.0
+Jan Gustav             13x13 live              0    0    0        -     1
+jaydfox                9x9 live                1    0    0    100.0
+jc636                  19x19 live              1    0    0    100.0
+JegoMx                 19x19 live              1    0    0    100.0
+jeroentjeb             9x9 blitz               0    1    0      0.0
+jgomo3                 13x13 correspondence    1    0    0    100.0
+joeyjoeyjoeey          9x9 live                1    0    0    100.0
+jog                    9x9 live                1    0    0    100.0
+jollo_                 13x13 live              1    0    0    100.0
+JonathanDuhamel        9x9 live                0    1    0      0.0
+js2601                 19x19 live              1    0    0    100.0
+Juan Pablo JP          9x9 live                1    0    0    100.0
+Junglejohn             9x9 live                1    0    0    100.0
+jupithunder4444        13x13 live              1    0    0    100.0
+Kakari123              13x13 live              0    1    0      0.0
+Kamphe                 9x9 live                0    1    0      0.0
+kandarl                19x19 live              0    1    0      0.0
+Keskelebô              9x9 live                1    0    0    100.0
+KhiHon                 9x9 live                1    0    0    100.0
+Kiamov Ildar           9x9 live                0    1    0      0.0
+kona2403               9x9 live                1    0    0    100.0
+kwohch                 19x19 live              0    1    0      0.0
+kzukdy                 9x9 live                0    1    0      0.0
+lagazelle              13x13 live              0    1    0      0.0
+lambdaExpr             9x9 live                1    0    0    100.0
+Lasermonkey            13x13 live              0    1    0      0.0
+Le rouge               13x13 live              0    1    0      0.0
+leandro_2nz            9x9 live                1    0    0    100.0
+legomemo               9x9 live                0    1    0      0.0
+LetsGo25               9x9 live                1    0    0    100.0
+llarson5810            19x19 correspondence    1    0    0    100.0
+lluisperegrino         9x9 live                0    1    0      0.0
+LordDenning            9x9 live                0    1    0      0.0
+lovemusic              19x19 live              0    1    0      0.0
+lucasfrodopassos       9x9 live                0    1    0      0.0
+lucidhouse             13x13 live              1    0    0    100.0
+Lygia                  13x13 correspondence    0    1    0      0.0
+Macac8                 9x9 live                0    1    0      0.0
+madsurgeon             9x9 live                1    0    0    100.0
+magofsta               19x19 live              0    1    0      0.0
+Manutsanun.j           9x9 live                0    1    0      0.0
+mariston               13x13 live              0    1    0      0.0
+MarketaS               13x13 live              1    0    0    100.0
+masterII               9x9 live                1    0    0    100.0
+matias.pjara           9x9 live                0    1    0      0.0
+mattschmucker          13x13 live              1    0    0    100.0
+maximiliannunez89      13x13 live              1    0    0    100.0
+maxinunez              9x9 live                0    1    0      0.0
+Mayantigo              13x13 live              1    0    0    100.0
+mcdonnap               9x9 live                0    0    0        -     1
+mehmetd                13x13 live              0    1    0      0.0
+Melanje                9x9 live                0    0    0        -     1
+mentolsuper14          9x9 live                1    0    0    100.0
+merigoucheman          9x9 live                1    0    0    100.0
+Merisi                 9x9 live                1    0    0    100.0
+merng                  19x19 live              0    1    0      0.0
+MI6                    9x9 live                0    1    0      0.0
+mikhail.trusfus        9x9 live                1    0    0    100.0
+Misha1978              9x9 live                0    1    0      0.0
+mlunati                9x9 live                1    0    0    100.0
+mn0                    13x13 live              1    0    0    100.0
+MonteDeFerro           19x19 live              1    0    0    100.0
+Mozmaz                 13x13 live              1    0    0    100.0
+mplayerm               13x13 live              1    0    0    100.0
+mr.dschwartz           13x13 live              1    0    0    100.0
+Myji                   9x9 live                0    1    0      0.0
+N-Gon                  13x13 live              0    1    0      0.0
+nanano                 9x9 live                0    1    0      0.0
+nemo0o_o0              9x9 live                1    0    0    100.0
+new.integer            13x13 correspondence    0    1    0      0.0
+newbie187              13x13 live              0    1    0      0.0
+newplayer1234567       13x13 live              0    1    0      0.0
+ngjx-wb19              9x9 live                1    0    0    100.0
+NiBo                   9x9 live                1    0    0    100.0
+NicolasUgarte          19x19 live              1    0    0    100.0
+Nikita Ezhov           9x9 live                1    0    0    100.0
+Ninja-Go               9x9 live                0    1    0      0.0
+nomisaurus             9x9 live                0    1    0      0.0
+Nyxus                  9x9 live                0    1    0      0.0
+okhobot032007          9x9 live                1    0    0    100.0
+Orbix19                13x13 correspondence    0    0    0        -     1
+original001            13x13 live              1    0    0    100.0
+p4nther_m0dern         9x9 live                0    1    0      0.0
+Pasbot                 9x9 live                0    0    0        -     1
+peeeej                 9x9 live                1    0    0    100.0
+Pepak                  9x9 live                0    0    0        -     1
+philkaydee             13x13 live              1    0    0    100.0
+player743              9x9 live                0    1    0      0.0
+PLS go easy            19x19 live              0    0    0        -     1
+Plsdnttellmamadisaintmarijuana 9x9 live                1    0    0    100.0
+PMEve                  9x9 live                1    0    0    100.0
+poozipotti             9x9 live                1    0    0    100.0
+porygon                13x13 live              0    0    0        -     1
+Prester Jane           13x13 correspondence    1    0    0    100.0
+PrimroseFeathers       9x9 live                0    1    0      0.0
+ProtectTheKing         9x9 live                1    0    0    100.0
+PsyDuck鸭子              13x13 live              0    1    0      0.0
+PvuHY                  9x9 live                1    0    0    100.0
+python-cheatsheet      13x13 live              0    1    0      0.0
+pzychotix              9x9 live                1    0    0    100.0
+rabbiliu0412           13x13 live              1    0    0    100.0
+Realjellyd             13x13 live              1    0    0    100.0
+Retro17                9x9 live                1    0    0    100.0
+rickshawdriver         9x9 live                1    0    0    100.0
+Riddle Master          9x9 live                0    1    0      0.0
+rizvir                 13x13 live              1    0    0    100.0
+Rocky_Rocks            13x13 live              0    1    0      0.0
+rodt2119               9x9 live                1    0    0    100.0
+ROMUL333               13x13 live              0    1    0      0.0
+rorykaufmann           9x9 live                1    0    0    100.0
+round lettuce          13x13 live              0    1    0      0.0
+Ruettelplatte          13x13 live              0    1    0      0.0
+RuthMoore              9x9 live                1    0    0    100.0
+ryoryo72               9x9 live                0    1    0      0.0
+s13090                 9x9 live                1    0    0    100.0
+SaitamaGo              13x13 live              1    0    0    100.0
+Saty08                 13x13 live              1    0    0    100.0
+Saukaima               19x19 live              0    1    0      0.0
+saw79                  9x9 live                0    1    0      0.0
+schreiber.juergen      19x19 live              0    1    0      0.0
+SergeyPogorelov        9x9 live                0    1    0      0.0
+setepontos             9x9 live                1    0    0    100.0
+Silver04               13x13 live              1    0    0    100.0
+simonmabee             13x13 live              0    1    0      0.0
+skyline88              13x13 live              1    0    0    100.0
+slow_sloth             9x9 live                1    0    0    100.0
+Snafu8                 19x19 live              0    1    0      0.0
+SnowyRNG               9x9 live                0    1    0      0.0
+SolisLucem             13x13 live              1    0    0    100.0
+something else         9x9 live                0    1    0      0.0
+summerfun              9x9 live                1    0    0    100.0
+Sustgo                 9x9 live                0    1    0      0.0
+the_monstrous_bird_OUKI 9x9 live                0    1    0      0.0
+TheGoChessMan          13x13 live              0    1    0      0.0
+thmscsn                9x9 live                1    0    0    100.0
+titso6                 9x9 live                0    1    0      0.0
+tobiasthefrail         9x9 live                0    1    0      0.0
+Toro-                  9x9 live                1    0    0    100.0
+True.Sar3813           9x9 live                0    1    0      0.0
+vallo.simon            13x13 live              1    0    0    100.0
+Victoria M             13x13 live              1    0    0    100.0
+vilan79                9x9 live                1    0    0    100.0
+vipulvpatil            9x9 live                0    1    0      0.0
+volando voy            9x9 live                0    1    0      0.0
+watchoutmane           9x9 live                0    1    0      0.0
+weeboy                 13x13 blitz             0    1    0      0.0
+WenSen                 9x9 live                0    1    0      0.0
+wesleyrporter          13x13 live              1    0    0    100.0
+wincha                 9x9 live                0    1    0      0.0
+Xavier777787           9x9 live                0    1    0      0.0
+xenufi                 9x9 live                1    0    0    100.0
+xjpmax                 19x19 live              1    0    0    100.0
+Xl_Ye                  9x9 live                0    1    0      0.0
+xlmtfcg                13x13 live              0    1    0      0.0
+Yarikawa2              13x13 correspondence    1    0    0    100.0
+YessyBoem              9x9 live                0    1    0      0.0
+YusufMehdi             9x9 live                1    0    0    100.0
+yuto.boittiaux         19x19 live              1    0    0    100.0
+Æblerov.               9x9 live                0    1    0      0.0
+Сунсин91               9x9 live                0    0    0        -     1
+юрий17                 13x13 correspondence    1    0    0    100.0
+胡成睿2                   13x13 live              1    0    0    100.0
+안녕하세요                  13x13 live              1    0    0    100.0
+왕만두                    19x19 live              0    1    0      0.0
+응기잇                    19x19 live              0    1    0      0.0
+
+TOTAL by type                                  W    L    D   Score% Annul  Live
+-------------------------------------------------------------------------------
+                       9x9 blitz               2    4    0     33.3     2
+                       9x9 correspondence      5    4    0     55.6     4
+                       9x9 live              151  132    0     53.4     9
+                       9x9 rapid               1    0    0    100.0
+                       13x13 blitz             0    1    0      0.0
+                       13x13 correspondence   22   22    0     50.0     4
+                       13x13 live             53   46    0     53.5     5
+                       19x19 correspondence  112   66    0     62.9     5     1
+                       19x19 live             31   57    0     35.2     9
+                       25x25 correspondence    3    0    0    100.0
+                       ALL                   380  332    0     53.4    38     1
